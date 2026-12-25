@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "updated": "2026-12-25T02:12:44",
-    "updated_display": "25.12.2026 02:12",
+    "updated": "2026-12-25T13:12:58",
+    "updated_display": "25.12.2026 13:12",
     "total_analyzed": 39,
     "failed": 1,
     "rsl_period_days": 26,
@@ -46,8 +46,8 @@
       "vol_ratio": 1.26,
       "rel_vs_dax": 13.33,
       "beta": 0.931,
-      "pe_ratio": 26.251366,
-      "div_yield": 400.0,
+      "pe_ratio": 25.967567,
+      "div_yield": 396.0,
       "atr_pct": 2.51,
       "atr_warning": false
     },
@@ -70,7 +70,7 @@
       "rel_vs_dax": 11.79,
       "beta": 0.793,
       "pe_ratio": 6.201781,
-      "div_yield": 718.0,
+      "div_yield": 702.0,
       "atr_pct": 2.48,
       "atr_warning": false
     },
@@ -93,7 +93,7 @@
       "rel_vs_dax": 5.83,
       "beta": 1.868,
       "pe_ratio": 31.313501,
-      "div_yield": 53.0,
+      "div_yield": 51.0,
       "atr_pct": 3.45,
       "atr_warning": false
     },
@@ -115,8 +115,8 @@
       "vol_ratio": 0.88,
       "rel_vs_dax": 6.46,
       "beta": 1.241,
-      "pe_ratio": 19.929113,
-      "div_yield": 348.0,
+      "pe_ratio": 20.132992,
+      "div_yield": 343.0,
       "atr_pct": 1.75,
       "atr_warning": false
     },
@@ -139,7 +139,7 @@
       "rel_vs_dax": 8.58,
       "beta": 0.33,
       "pe_ratio": 15.682796,
-      "div_yield": 346.0,
+      "div_yield": 343.0,
       "atr_pct": 1.75,
       "atr_warning": false
     },
@@ -162,7 +162,7 @@
       "rel_vs_dax": -2.18,
       "beta": 1.966,
       "pe_ratio": 43.17544,
-      "div_yield": 72.0,
+      "div_yield": 71.0,
       "atr_pct": 3.74,
       "atr_warning": false
     },
@@ -185,7 +185,7 @@
       "rel_vs_dax": 8.55,
       "beta": 0.549,
       "pe_ratio": 29.004221,
-      "div_yield": 144.0,
+      "div_yield": 140.0,
       "atr_pct": 3.81,
       "atr_warning": false
     },
@@ -208,7 +208,7 @@
       "rel_vs_dax": 4.16,
       "beta": 0.95,
       "pe_ratio": 32.909954,
-      "div_yield": 770.0,
+      "div_yield": 757.0,
       "atr_pct": 2.45,
       "atr_warning": false
     },
@@ -231,7 +231,7 @@
       "rel_vs_dax": 3.92,
       "beta": 0.935,
       "pe_ratio": null,
-      "div_yield": 619.0,
+      "div_yield": 610.0,
       "atr_pct": 2.45,
       "atr_warning": false
     },
@@ -253,8 +253,8 @@
       "vol_ratio": 0.92,
       "rel_vs_dax": 2.2,
       "beta": 0.808,
-      "pe_ratio": 13.601351,
-      "div_yield": 375.0,
+      "pe_ratio": 13.510066,
+      "div_yield": 370.0,
       "atr_pct": 2.31,
       "atr_warning": false
     },
@@ -276,8 +276,8 @@
       "vol_ratio": 1.3,
       "rel_vs_dax": -0.11,
       "beta": 0.741,
-      "pe_ratio": 6.978947,
-      "div_yield": 897.0,
+      "pe_ratio": 7.1162786,
+      "div_yield": 880.0,
       "atr_pct": 2.23,
       "atr_warning": false
     },
@@ -300,7 +300,7 @@
       "rel_vs_dax": 0.78,
       "beta": 0.566,
       "pe_ratio": 20.199116,
-      "div_yield": 165.0,
+      "div_yield": 164.0,
       "atr_pct": 2.09,
       "atr_warning": false
     },
@@ -323,7 +323,7 @@
       "rel_vs_dax": 2.79,
       "beta": 0.874,
       "pe_ratio": 23.36548,
-      "div_yield": 221.0,
+      "div_yield": 217.0,
       "atr_pct": 1.65,
       "atr_warning": false
     },
@@ -346,7 +346,7 @@
       "rel_vs_dax": 2.34,
       "beta": 0.645,
       "pe_ratio": 15.812582,
-      "div_yield": 360.0,
+      "div_yield": 354.0,
       "atr_pct": 1.64,
       "atr_warning": false
     },
@@ -369,7 +369,7 @@
       "rel_vs_dax": 2.61,
       "beta": 0.552,
       "pe_ratio": 63.68421,
-      "div_yield": 200.0,
+      "div_yield": 198.0,
       "atr_pct": 1.83,
       "atr_warning": false
     },
@@ -414,8 +414,8 @@
       "vol_ratio": 1.36,
       "rel_vs_dax": 1.0,
       "beta": 0.769,
-      "pe_ratio": 26.759258,
-      "div_yield": 181.0,
+      "pe_ratio": 26.5625,
+      "div_yield": 180.0,
       "atr_pct": 1.38,
       "atr_warning": false
     },
@@ -438,7 +438,7 @@
       "rel_vs_dax": -1.96,
       "beta": 0.276,
       "pe_ratio": 26.812553,
-      "div_yield": 131.0,
+      "div_yield": 129.0,
       "atr_pct": 1.91,
       "atr_warning": false
     },
@@ -460,8 +460,8 @@
       "vol_ratio": 0.98,
       "rel_vs_dax": 0.16,
       "beta": 0.258,
-      "pe_ratio": 10.966316,
-      "div_yield": 407.0,
+      "pe_ratio": 11.180333,
+      "div_yield": 403.0,
       "atr_pct": 1.57,
       "atr_warning": false
     },
@@ -484,7 +484,7 @@
       "rel_vs_dax": -0.46,
       "beta": 1.033,
       "pe_ratio": 8.976471,
-      "div_yield": 332.0,
+      "div_yield": 328.0,
       "atr_pct": 2.54,
       "atr_warning": false
     },
@@ -507,7 +507,7 @@
       "rel_vs_dax": -3.13,
       "beta": 1.339,
       "pe_ratio": 24.561975,
-      "div_yield": 212.0,
+      "div_yield": 209.0,
       "atr_pct": 2.34,
       "atr_warning": false
     },
@@ -530,7 +530,7 @@
       "rel_vs_dax": 0.93,
       "beta": 0.567,
       "pe_ratio": 55.9887,
-      "div_yield": 127.0,
+      "div_yield": 126.0,
       "atr_pct": 1.81,
       "atr_warning": false
     },
@@ -552,8 +552,8 @@
       "vol_ratio": 0.89,
       "rel_vs_dax": -13.45,
       "beta": 0.757,
-      "pe_ratio": 11.826856,
-      "div_yield": 335.0,
+      "pe_ratio": 11.662022,
+      "div_yield": 329.0,
       "atr_pct": 2.35,
       "atr_warning": false
     },
@@ -576,7 +576,7 @@
       "rel_vs_dax": -0.78,
       "beta": 0.084,
       "pe_ratio": 12.948328,
-      "div_yield": 422.0,
+      "div_yield": 419.0,
       "atr_pct": 1.54,
       "atr_warning": false
     },
@@ -599,7 +599,7 @@
       "rel_vs_dax": 0.38,
       "beta": 0.796,
       "pe_ratio": 11.434524,
-      "div_yield": 299.0,
+      "div_yield": 297.0,
       "atr_pct": 1.68,
       "atr_warning": false
     },
@@ -622,7 +622,7 @@
       "rel_vs_dax": 0.97,
       "beta": 0.805,
       "pe_ratio": 34.89819,
-      "div_yield": 144.0,
+      "div_yield": 143.0,
       "atr_pct": 1.69,
       "atr_warning": false
     },
@@ -644,8 +644,8 @@
       "vol_ratio": 1.13,
       "rel_vs_dax": 2.31,
       "beta": 1.439,
-      "pe_ratio": 9.741847,
-      "div_yield": 711.0,
+      "pe_ratio": 9.795081,
+      "div_yield": 697.0,
       "atr_pct": 2.03,
       "atr_warning": false
     },
@@ -668,7 +668,7 @@
       "rel_vs_dax": -4.38,
       "beta": 0.728,
       "pe_ratio": 27.455862,
-      "div_yield": 133.0,
+      "div_yield": 132.0,
       "atr_pct": 2.43,
       "atr_warning": false
     },
@@ -691,7 +691,7 @@
       "rel_vs_dax": -4.51,
       "beta": 1.103,
       "pe_ratio": 17.638556,
-      "div_yield": 329.0,
+      "div_yield": 324.0,
       "atr_pct": 1.77,
       "atr_warning": false
     },
@@ -736,8 +736,8 @@
       "vol_ratio": 1.13,
       "rel_vs_dax": -4.66,
       "beta": 0.732,
-      "pe_ratio": 18.416962,
-      "div_yield": 204.0,
+      "pe_ratio": 18.48227,
+      "div_yield": 201.0,
       "atr_pct": 2.12,
       "atr_warning": false
     },
@@ -760,7 +760,7 @@
       "rel_vs_dax": -4.24,
       "beta": 0.76,
       "pe_ratio": 22.288889,
-      "div_yield": 451.0,
+      "div_yield": 449.0,
       "atr_pct": 1.76,
       "atr_warning": false
     },
@@ -782,8 +782,8 @@
       "vol_ratio": 1.26,
       "rel_vs_dax": -3.69,
       "beta": 0.497,
-      "pe_ratio": 18.45629,
-      "div_yield": 241.0,
+      "pe_ratio": 18.535332,
+      "div_yield": 239.0,
       "atr_pct": 1.26,
       "atr_warning": false
     },
@@ -806,7 +806,7 @@
       "rel_vs_dax": -8.04,
       "beta": 0.525,
       "pe_ratio": 20.768059,
-      "div_yield": 349.0,
+      "div_yield": 348.0,
       "atr_pct": 1.92,
       "atr_warning": false
     },
@@ -829,7 +829,7 @@
       "rel_vs_dax": -8.63,
       "beta": 1.113,
       "pe_ratio": 17.545845,
-      "div_yield": 173.0,
+      "div_yield": 172.0,
       "atr_pct": 2.4,
       "atr_warning": false
     },
@@ -852,7 +852,7 @@
       "rel_vs_dax": -7.83,
       "beta": 0.833,
       "pe_ratio": 19.07826,
-      "div_yield": 110.0,
+      "div_yield": 109.0,
       "atr_pct": 4.3,
       "atr_warning": false
     },
@@ -875,7 +875,7 @@
       "rel_vs_dax": -5.07,
       "beta": 0.803,
       "pe_ratio": 14.982533,
-      "div_yield": 214.0,
+      "div_yield": 210.0,
       "atr_pct": 3.02,
       "atr_warning": false
     },
@@ -897,7 +897,7 @@
       "vol_ratio": 1.09,
       "rel_vs_dax": -7.29,
       "beta": 0.456,
-      "pe_ratio": 17.693737,
+      "pe_ratio": 17.734884,
       "div_yield": 131.0,
       "atr_pct": 2.02,
       "atr_warning": false
