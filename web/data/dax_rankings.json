@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "updated": "2027-01-01T14:38:23",
-    "updated_display": "01.01.2027 14:38",
+    "updated": "2027-01-02T02:27:48",
+    "updated_display": "02.01.2027 02:27",
     "total_analyzed": 39,
     "failed": 1,
     "rsl_period_days": 26,
@@ -92,7 +92,7 @@
       "vol_ratio": 0.7,
       "rel_vs_dax": 12.02,
       "beta": 0.931,
-      "pe_ratio": 26.327868,
+      "pe_ratio": 26.043243,
       "div_yield": 394.0,
       "atr_pct": 2.36,
       "atr_warning": false
@@ -184,7 +184,7 @@
       "vol_ratio": 0.51,
       "rel_vs_dax": 6.18,
       "beta": 1.241,
-      "pe_ratio": 19.974684,
+      "pe_ratio": 20.179028,
       "div_yield": 342.0,
       "atr_pct": 1.69,
       "atr_warning": false
@@ -230,7 +230,7 @@
       "vol_ratio": 0.44,
       "rel_vs_dax": 1.85,
       "beta": 0.808,
-      "pe_ratio": 13.739864,
+      "pe_ratio": 13.647651,
       "div_yield": 366.0,
       "atr_pct": 2.09,
       "atr_warning": false
@@ -299,7 +299,7 @@
       "vol_ratio": 0.78,
       "rel_vs_dax": 1.13,
       "beta": 0.741,
-      "pe_ratio": 7.0000005,
+      "pe_ratio": 7.137746,
       "div_yield": 877.0,
       "atr_pct": 2.07,
       "atr_warning": false
@@ -368,7 +368,7 @@
       "vol_ratio": 0.49,
       "rel_vs_dax": -2.54,
       "beta": 1.033,
-      "pe_ratio": 9.384384,
+      "pe_ratio": 9.191176,
       "div_yield": 320.0,
       "atr_pct": 2.21,
       "atr_warning": false
@@ -460,7 +460,7 @@
       "vol_ratio": 0.67,
       "rel_vs_dax": -1.9,
       "beta": 0.258,
-      "pe_ratio": 11.043622,
+      "pe_ratio": 11.259148,
       "div_yield": 400.0,
       "atr_pct": 1.23,
       "atr_warning": false
@@ -736,7 +736,7 @@
       "vol_ratio": 0.57,
       "rel_vs_dax": 0.15,
       "beta": 1.439,
-      "pe_ratio": 9.747282,
+      "pe_ratio": 9.800546,
       "div_yield": 697.0,
       "atr_pct": 1.9,
       "atr_warning": false
@@ -828,7 +828,7 @@
       "vol_ratio": 0.64,
       "rel_vs_dax": -4.41,
       "beta": 0.497,
-      "pe_ratio": 18.405117,
+      "pe_ratio": 18.48394,
       "div_yield": 240.0,
       "atr_pct": 1.22,
       "atr_warning": false
@@ -851,7 +851,7 @@
       "vol_ratio": 0.83,
       "rel_vs_dax": -9.58,
       "beta": 0.833,
-      "pe_ratio": 18.925478,
+      "pe_ratio": 18.991304,
       "div_yield": 110.0,
       "atr_pct": 3.92,
       "atr_warning": false
